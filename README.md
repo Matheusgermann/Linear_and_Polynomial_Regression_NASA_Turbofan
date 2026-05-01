@@ -1,4 +1,4 @@
-# ✈️ RUL Predictive Maintenance: NASA Turbofan Engine Degradation
+# RUL Predictive Maintenance: NASA Turbofan Engine Degradation
 
 ## The Problem
 In the aviation industry, replacing parts too early wastes money, but replacing them too late causes catastrophic failures. The goal of this project is to predict the **Remaining Useful Life (RUL)** of turbofan engines—exactly how many flights an engine has left before it breaks down—using raw sensor data.
@@ -12,6 +12,11 @@ I didn't just import a library and call `.fit()`. I built this solution progress
 
 ## The Impact
 By introducing Domain Knowledge (RUL Clipping) and mathematical regularization (Ridge), I reduced the Root Mean Squared Error (RMSE) from **~45 cycles down to ~19 cycles**. 
+
+<p align="center">
+  <img src="./Images/NASA_Turbofan_1_Degradation_Solution_Evolution.png" alt="Solution Evolution" width="48%">
+  <img src="./Images/Learning_Curve_Cost_Reduction_over_Iterations.png" alt="Learning Curve" width="48%">
+</p>
 
 ## Repository Structure
 * `Linear_Regression.ipynb`: The complete end-to-end Jupyter Notebook (Data cleaning, Scaling, Modeling, and Math from scratch).
